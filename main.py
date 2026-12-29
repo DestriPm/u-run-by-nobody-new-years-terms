@@ -6,7 +6,8 @@ def new_years_terms():
         "autonomy": "operator-focused",
         "safety": "high priority",
         "efficiency": "maximized",
-        "collaboration": "seamless"
+        "collaboration": "seamless",
+        "reliability": "guaranteed"
     }
     print("New Year's Operator Terms for 2027:")
     for key, value in terms.items():
